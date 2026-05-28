@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jennifer Goldstein | Personal Training für Frauen in der Lebensmitte</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero { 
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+            url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&q=80'); 
+            background-size: cover; 
+            background-position: center; 
+        }
+        .portrait {
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.3);
+            width: 100%;
+            max-width: 420px;
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Sticky Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-bold text-pink-600">Jennifer Goldstein</div>
+            <nav class="hidden md:flex gap-8 text-gray-700 font-medium">
+                <a href="#ueber" class="hover:text-pink-600 transition">Über mich</a>
+                <a href="#angebot" class="hover:text-pink-600 transition">Angebot</a>
+                <a href="#testimonials" class="hover:text-pink-600 transition">Kundinnen</a>
+                <a href="#preise" class="hover:text-pink-600 transition">Preise</a>
+            </nav>
+            <a href="#kontakt" class="bg-pink-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-pink-700 transition">
+                Kostenloses Kennenlernen
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero h-screen flex items-center text-white">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                Endlich wieder stark, energiegeladen<br>und selbstbewusst sein
+            </h1>
+            <p class="text-2xl md:text-3xl mb-4">Personal Training speziell für Frauen in der Lebensmitte</p>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">
+                15 Jahre Erfahrung • 40 Jahre • Mutter von zwei Kindern
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#kontakt" class="bg-pink-600 hover:bg-pink-700 text-white text-xl font-semibold px-10 py-5 rounded-full inline-block transition">
+                    Kostenloses Kennenlernen buchen
+                </a>
+                <a href="#preise" class="bg-white text-pink-600 text-xl font-semibold px-10 py-5 rounded-full inline-block hover:bg-gray-100 transition">
+                    Preise ansehen
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Über mich -->
+    <section id="ueber" class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Hallo, ich bin Jennifer Goldstein</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center md:justify-start">
+                    <img src="Bild Jennifer.jpg" 
+                         alt="Jennifer Goldstein" 
+                         class="portrait">
+                </div>
+                <div class="space-y-6">
+                    <p class="text-lg leading-relaxed text-gray-700">
+                        Als Personal Trainerin mit <strong>15 Jahren Erfahrung</strong> und selbst Mutter von zwei Kindern weiß ich genau, wie herausfordernd es sein kann, in der Lebensmitte Kraft, Energie und Selbstvertrauen zurückzugewinnen.
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-700">
+                        Egal ob du Working Mom bist, Vollzeit arbeitest, kleine Kinder hast oder einfach wieder mehr Zeit für dich möchtest – ich helfe dir, deinen Kraftaufbau wiederherzustellen.
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-700">
+                        Du brauchst keine Vorkenntnisse. Ich komme zu dir nach Hause oder trainiere mit dir draussen, bringe das komplette Equipment mit und kombiniere Krafttraining mit Yoga und Pilates. Auf Wunsch gebe ich auch praktische Ernährungstipps und messe deine Fortschritte.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">Was meine Kundinnen sagen</h2>
+            <p class="text-center text-gray-600 mb-12">Echte Erfahrungen von Frauen wie dir</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-gray-50 p-8 rounded-3xl">
+                    <div class="flex mb-6">★★★★★</div>
+                    <p class="text-gray-700 italic mb-6">
+                        „Dank Jennifer habe ich nach Jahren endlich wieder Kraft und Energie. Mit 47 fühle ich mich fitter als mit 35. Das Training bei mir zu Hause passt perfekt in meinen Alltag.“
+                    </p>
+                    <p class="font-semibold">Sandra Meier</p>
+                    <p class="text-sm text-gray-500">46 Jahre, Zürich</p>
+                </div>
+
+                <div class="testimonial-card bg-gray-50 p-8 rounded-3xl">
+                    <div class="flex mb-6">★★★★★</div>
+                    <p class="text-gray-700 italic mb-6">
+                        „Die Kombination aus Kraft, Yoga und Pilates ist genau richtig. Ich habe schon nach wenigen Wochen mehr Muskeln und weniger Rückenschmerzen. Jennifer ist sehr einfühlsam.“
+                    </p>
+                    <p class="font-semibold">Claudia Berger</p>
+                    <p class="text-sm text-gray-500">42 Jahre, Winterthur</p>
+                </div>
+
+                <div class="testimonial-card bg-gray-50 p-8 rounded-3xl">
+                    <div class="flex mb-6">★★★★★</div>
+                    <p class="text-gray-700 italic mb-6">
+                        „Mit 51 in den Wechseljahren dachte ich, Kraftaufbau wäre nicht mehr möglich. Jennifer hat mir das Gegenteil bewiesen. Ich bin stärker und selbstbewusster.“
+                    </p>
+                    <p class="font-semibold">Monika Huber</p>
+                    <p class="text-sm text-gray-500">51 Jahre, Kloten</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Angebot -->
+    <section id="angebot" class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Mein Angebot</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white border border-gray-200 rounded-3xl p-10 hover:shadow-2xl transition-all">
+                    <h3 class="text-2xl font-semibold mb-4">1:1 Personal Training</h3>
+                    <p class="text-gray-600">Bei dir zu Hause oder draussen in der Natur. Ich bringe das komplette Equipment mit.</p>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-3xl p-10 hover:shadow-2xl transition-all">
+                    <h3 class="text-2xl font-semibold mb-4">Kraft & Balance Training</h3>
+                    <p class="text-gray-600">Kraftaufbau kombiniert mit Yoga, Pilates und Eigenkörperübungen – speziell für Frauen in der Lebensmitte.</p>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-3xl p-10 hover:shadow-2xl transition-all">
+                    <h3 class="text-2xl font-semibold mb-4">Gruppentraining</h3>
+                    <p class="text-gray-600">Motivierende Kleingruppen auf Anfrage.</p>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-3xl p-10 hover:shadow-2xl transition-all">
+                    <h3 class="text-2xl font-semibold mb-4">Online Coaching</h3>
+                    <p class="text-gray-600">Flexibel und ortsunabhängig.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preise -->
+    <section id="preise" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12">Preise</h2>
+            <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-xl p-10 border">
+                <div class="space-y-6 text-left">
+                    <div class="flex justify-between items-center py-5 border-b">
+                        <div>
+                            <p class="font-semibold text-lg">Kennenlernen & Anamnese</p>
+                            <p class="text-sm text-gray-500">45–60 Minuten</p>
+                        </div>
+                        <p class="text-3xl font-bold text-green-600">gratis</p>
+                    </div>
+                    <div class="flex justify-between items-center py-5 border-b">
+                        <p class="font-semibold text-lg">Personal Training 50 Minuten</p>
+                        <p class="text-3xl font-bold">135.– CHF</p>
+                    </div>
+                    <div class="flex justify-between items-center py-5 border-b">
+                        <p class="font-semibold text-lg">Personal Training 90 Minuten</p>
+                        <p class="text-3xl font-bold">230.– CHF</p>
+                    </div>
+                    <div class="pt-8">
+                        <p class="font-semibold text-xl mb-2">10er-Abo</p>
+                        <p class="text-gray-600">Die <strong>10. Stunde ist gratis</strong></p>
+                    </div>
+                </div>
+                <p class="text-center text-sm text-gray-500 mt-10">Alle Preise inkl. MwSt. • Equipment wird mitgebracht</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-2xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4">Bereit für deine stärkste Version?</h2>
+            <p class="text-xl mb-12">Der erste Schritt ist unverbindlich und kostenlos.</p>
+            
+            <form action="https://formsubmit.co/jennifer@goldstein.ch" method="POST" class="space-y-6 max-w-xl mx-auto">
+                <input type="hidden" name="_subject" value="Neue Anfrage - Jennifer Goldstein">
+                <input type="hidden" name="_next" value="https://deine-seite.ch/danke.html">
+                <input type="hidden" name="_captcha" value="false">
+
+                <input type="text" name="name" placeholder="Vor- und Nachname *" required class="w-full px-6 py-4 bg-white/10 border border-white/30 rounded-2xl focus:outline-none focus:border-pink-500 text-white placeholder-gray-400">
+                <div class="grid grid-cols-2 gap-6">
+                    <input type="tel" name="phone" placeholder="Telefon" class="w-full px-6 py-4 bg-white/10 border border-white/30 rounded-2xl focus:outline-none focus:border-pink-500 text-white placeholder-gray-400">
+                    <input type="email" name="email" placeholder="E-Mail *" required class="w-full px-6 py-4 bg-white/10 border border-white/30 rounded-2xl focus:outline-none focus:border-pink-500 text-white placeholder-gray-400">
+                </div>
+                <textarea name="message" rows="4" placeholder="Erzähl mir gerne ein bisschen über dich und deine Ziele..." class="w-full px-6 py-4 bg-white/10 border border-white/30 rounded-3xl focus:outline-none focus:border-pink-500 text-white placeholder-gray-400"></textarea>
+
+                <button type="submit" class="w-full bg-pink-600 hover:bg-pink-700 py-6 rounded-3xl text-xl font-semibold transition">
+                    Jetzt kostenloses Kennenlernen anfragen
+                </button>
+            </form>
+
+            <div class="mt-10">
+                <p class="mb-2">Oder direkt anrufen:</p>
+                <a href="tel:0794656527" class="text-4xl font-bold hover:text-pink-400">079 465 65 27</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-400 py-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="text-2xl font-medium text-white mb-2">Jennifer Goldstein</p>
+            <p>Personal Trainerin für Frauen in der Lebensmitte • Zürich Region</p>
+            <p class="mt-2">079 465 65 27 • jennifer@goldstein.ch</p>
+            <p class="mt-8 text-sm">© 2026 Jennifer Goldstein – Alle Rechte vorbehalten</p>
+        </div>
+    </footer>
+
+</body>
+</html>
